@@ -1,0 +1,3 @@
+Creating Events Contract using solidity and deploying to ethereum block chain.
+
+Using Private ethereum client using testrpc network to interact with ethereum.
