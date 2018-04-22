@@ -1,0 +1,5 @@
+Welcome to the settlement-eth-dapp wiki!
+
+* This wiki gives you description of settlment events processing in Distributed Ledger using ethereum smart contracts.
+
+[Work Flow ]
